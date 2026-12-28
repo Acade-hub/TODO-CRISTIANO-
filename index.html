@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#020b20">
+<title>IA TODO CRISTIANO</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="./"><span class="brand-icon">✦</span><span>IA TODO <b>CRISTIANO</b><small>TU INTELIGENCIA ARTIFICIAL BÍBLICA</small></span></a>
+  <span class="online"><i></i> INVESTIGADOR BÍBLICO</span>
+</header>
+<main>
+  <section class="cover">
+    <img src="./assets/portada-neon.png" alt="IA Todo Cristiano: Biblia flotante sobre una esfera holográfica azul">
+    <div class="cover-actions">
+      <a href="#consulta">CONSULTAR IA</a><a href="#biblioteca">EXPLORAR TEMAS</a>
+    </div>
+  </section>
+
+  <section class="search-section" id="consulta">
+    <div class="section-title"><span>ASISTENTE DE ESTUDIO</span><h1>¿Qué deseas investigar?</h1><p>Escribe un tema bíblico, teológico o ministerial.</p></div>
+    <div class="searchbox">
+      <textarea id="question" rows="2" placeholder="Ej.: El ministerio profético en la Biblia..."></textarea>
+      <button id="searchBtn"><span>⌕</span> INVESTIGAR TEMA <b>➜</b></button>
+    </div>
+    <div class="quick-topics">
+      <button data-q="¿Qué enseña la Biblia sobre la oración?">Oración</button>
+      <button data-q="¿Qué es el ministerio profético según la Biblia?">Ministerio profético</button>
+      <button data-q="Estudio bíblico sobre la salvación">Salvación</button>
+      <button data-q="¿Cuáles son los cinco ministerios de Efesios 4:11?">Cinco ministerios</button>
+    </div>
+    <div id="results" class="results hidden">
+      <div class="result-head"><div><span>INVESTIGACIÓN PREPARADA</span><h2 id="resultTitle">Resultados</h2></div><button id="copyBtn" class="copy">COPIAR</button></div>
+      <div id="localAnswer" class="local-answer"></div>
+      <h3 class="source-title">CONSULTAR FUENTES EXTERNAS</h3>
+      <p class="source-explain">Selecciona una fuente para abrir los resultados actuales en ese servicio. Por restricciones de los buscadores, esta web no puede leer ni combinar automáticamente todas sus páginas.</p>
+      <div id="sourceGrid" class="source-grid"></div>
+    </div>
+  </section>
+
+  <section class="library-section" id="biblioteca">
+    <div class="section-title"><span>CONOCIMIENTO CRISTIANO</span><h2>Explora nuestras materias</h2></div>
+    <div id="categories" class="category-grid"></div>
+  </section>
+  <section class="ministries-section">
+    <div class="section-title"><span>FORMACIÓN Y SERVICIO</span><h2>Ministerios cristianos</h2></div>
+    <div id="ministries" class="ministry-grid"></div>
+  </section>
+  <footer><b>IA TODO CRISTIANO</b><p>Herramienta de consulta y estudio. Verifica cada referencia en el texto bíblico y contrasta las interpretaciones.</p><small>Sin cuentas · Sin base de datos · Sin API de IA</small></footer>
+</main>
+<script type="module" src="./app.js"></script>
+</body></html>
