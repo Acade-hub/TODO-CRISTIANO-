@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071326">
+  <meta name="description" content="IA Todo Cristiano: estudio bíblico, teología, ministerios e investigación cristiana.">
+  <title>IA TODO CRISTIANO</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">✦</span><span>IA <b>TODO CRISTIANO</b><small>ESTUDIO · INVESTIGACIÓN · FORMACIÓN</small></span></a>
+    <span class="local-pill"><i></i> MODO LOCAL</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">CONOCIMIENTO BÍBLICO EN UN SOLO LUGAR</p>
+        <h1>Explora, estudia<br><span>y aprende.</span></h1>
+        <p class="hero-sub">Un espacio de estudio cristiano con IA local experimental, biblioteca temática y herramientas para investigar en la web.</p>
+      </div>
+      <div class="scene-wrap" aria-label="Esfera holográfica con avatar y Biblia flotante">
+        <canvas id="scene"></canvas>
+        <div class="scene-caption"><span class="pulse"></span> NÚCLEO DE ESTUDIO</div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="section-heading">
+        <div><p class="eyebrow">ASISTENTE DE ESTUDIO</p><h2>¿Qué deseas investigar?</h2></div>
+        <span class="tag">SIN CUENTA · SIN BASE DE DATOS</span>
+      </div>
+      <div class="ask-card">
+        <label for="question">Escribe una pregunta o un tema cristiano</label>
+        <textarea id="question" rows="3" placeholder="Ej.: ¿Qué enseña la Biblia sobre el ministerio profético?"></textarea>
+        <div class="ask-actions">
+          <span class="hint">La IA local requiere un navegador compatible con WebGPU y descargar un modelo.</span>
+          <button id="askBtn" class="primary">Investigar tema <span>↗</span></button>
+        </div>
+      </div>
+
+      <div class="tool-grid">
+        <article class="tool-card">
+          <div class="tool-icon">◉</div><div><h3>IA local experimental</h3><p>Intenta ejecutar un modelo abierto en tu propio dispositivo. No usa una API de IA.</p></div>
+          <div class="tool-bottom"><span id="aiStatus" class="status">Modelo no cargado</span><button id="loadModel" class="secondary">Cargar IA local</button></div>
+          <div class="progress-track"><div id="progress"></div></div>
+          <small id="modelNote" class="muted">La descarga inicial puede ser grande y consumir datos. Se recomienda Wi-Fi.</small>
+        </article>
+        <article class="tool-card">
+          <div class="tool-icon">⌕</div><div><h3>Investigador web</h3><p>Abre búsquedas especializadas en diferentes fuentes. Los resultados se consultan en sus sitios originales.</p></div>
+          <div class="tool-bottom"><span class="status">Buscadores externos</span><button id="webSearch" class="secondary">Buscar en la web</button></div>
+          <small class="muted">No se extrae contenido privado ni se rastrean todas las redes automáticamente.</small>
+        </article>
+      </div>
+    </section>
+
+    <section id="results" class="results hidden">
+      <div class="section-heading"><div><p class="eyebrow">RESPUESTA ORGANIZADA</p><h2 id="resultTitle">Resultado</h2></div><button id="copyAnswer" class="secondary">Copiar respuesta</button></div>
+      <div id="answer" class="answer-card" aria-live="polite"></div>
+      <div id="sourceLinks" class="source-grid"></div>
+    </section>
+
+    <section class="library">
+      <div class="section-heading"><div><p class="eyebrow">BIBLIOTECA TEMÁTICA</p><h2>Áreas de formación</h2></div><span class="tag">CONTENIDO INCLUIDO</span></div>
+      <div id="categories" class="category-grid"></div>
+    </section>
+
+    <section class="ministry">
+      <div><p class="eyebrow">FORMACIÓN MINISTERIAL</p><h2>Estudia los ministerios<br>y las formas de servicio.</h2><p class="muted">Consulta sus fundamentos bíblicos, funciones, historia e interpretaciones en distintas tradiciones cristianas.</p></div>
+      <div id="ministries" class="ministry-list"></div>
+    </section>
+    <footer><div class="brand footer-brand"><span class="brand-mark">✦</span><span>IA <b>TODO CRISTIANO</b></span></div><p>Herramienta de estudio. Contrasta las interpretaciones con el texto bíblico y fuentes confiables.</p><p class="copyright">© 2026 · Aplicación estática · No representa una iglesia ni una autoridad espiritual.</p></footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
